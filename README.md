@@ -1,8 +1,8 @@
-# 🚀 Speed Coding Challenge
+# Speed Coding Challenge
 
-A fun minigame where you solve 3 Python coding problems! Perfect for coding practice, interviews, or just having fun with code.
+A fun minigame where you solve 3 Python coding problems for fun
 
-## 🎯 The Challenge
+## The Challenge
 
 Complete 3 Python coding problems as quickly as you can:
 
@@ -10,7 +10,7 @@ Complete 3 Python coding problems as quickly as you can:
 2. **FizzBuzz** - `fizzbuzz.py`  
 3. **Make a Pyramid** - `pyramid.py`
 
-## 🚀 Quick Start
+## Quick Start
 
 1. **Clone this repository**
    ```bash
@@ -28,7 +28,7 @@ Complete 3 Python coding problems as quickly as you can:
    python main.py --help
    ```
 
-## 📋 How to Play
+##  How to Play
 
 1. Open each Python file in your favorite editor
 2. Find the function with `TODO: Implement this function`
@@ -36,7 +36,7 @@ Complete 3 Python coding problems as quickly as you can:
 4. Run `python main.py` to test your solutions
 5. Fix any failing tests and try again!
 
-## 📁 Files Overview
+## Files Overview
 
 | File | Problem | Difficulty | Description |
 |------|---------|------------|-------------|
@@ -44,21 +44,21 @@ Complete 3 Python coding problems as quickly as you can:
 | `fizzbuzz.py` | FizzBuzz | ⭐⭐ | Classic FizzBuzz with 3, 5, and 15 rules |
 | `pyramid.py` | Make a Pyramid | ⭐⭐⭐ | Create a centered pyramid with asterisks |
 
-## 🧪 Testing
+## Testing
 
 Each file contains comprehensive test cases that will:
 - ✅ Show you exactly what's expected
 - ❌ Point out what went wrong
 - 📊 Give you a score for each problem
 
-## 💡 Tips for Success
+## Tips for Success
 
 - **Read carefully**: Each problem has detailed instructions and examples
 - **Test frequently**: Run `python main.py` often to check your progress
 - **Don't modify tests**: The test cases are there to help you!
 - **Ask questions**: If you get stuck, don't hesitate to ask for help
 
-## 🏆 Scoring
+## Scoring
 
 - **3/3 problems solved**: 🎉 Perfect! You're ready for advanced challenges!
 - **2/3 problems solved**: 👍 Great work! You're on the right track!
